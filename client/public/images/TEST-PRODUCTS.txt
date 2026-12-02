@@ -1,0 +1,10 @@
+4 PANG-TEST NA PRODUCTS PARA SA ADMIN CRUD
+(Admin > Products > + Add product, tapos i-type ang mga ito)
+
+1) Name: Budol Hoodie        Price: 899    Stock: 15   Image filename: hoodie.png      Categories: New arrivals, Best sellers
+2) Name: Street Sneakers     Price: 1299   Stock: 12   Image filename: sneakers.png    Categories: New arrivals, Gifts
+3) Name: Campus Backpack     Price: 999    Stock: 18   Image filename: backpack.png    Categories: Essentials, Deals
+4) Name: Classic Shades      Price: 249    Stock: 30   Image filename: sunglasses.png  Categories: Essentials, Gifts
+
+Pang-test ng EDIT: palitan ang presyo o stock ng isa sa mga ito.
+Pang-test ng DELETE: i-delete ang isa sa mga ito.
